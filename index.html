@@ -4,6 +4,7 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Home | Viva Clayworks</title>
+	<meta name="robots" content="noindex">
 
 	<!------STYLES------->
 	<link rel="stylesheet" type="text/css" href="normalize.css">
@@ -68,16 +69,16 @@
 			
 			<div class="container">
 
-				<div class="row row-justify-center">
+				<div class="row row-justify-center hero-wrapper">
 
-					<div class="col col-lg-12">
+					<div class="col hero-title">
 						<h1 class="u-text-center">Let's Make Something</h1>
-						<p class="u-text-center">We are passionate about clay and our joy is sharing our passion with you. If you want to sink your hands in the clay and learn pottery our studio is your creative home base.</p>
 					</div> <!-----COLUMN ENDS----->
 
-					<div class="col col-lg-2">
+					<div class="col hero-description ">
+						<p class="u-text-center">We are passionate about clay and our joy is sharing our passion with you. If you want to sink your hands in the clay and learn pottery our studio is your creative home base.</p>
 						<a class="button-white"> LEARN MORE</a>
-					</div> <!-----COLUMN ENDS----->
+					</div>
 					
 				</div> <!-----ROW ENDS------>
 				
@@ -87,7 +88,7 @@
 
 
 		<!------ STAGES SECTION ------->
-		<section class="bg-color-honey">
+		<section class="u-section-padding bg-color-honey">
 			
 			<div class="container">
 				
@@ -173,14 +174,12 @@
 
 
 		<!------CLASSES SECTION------>
-		<section>
+		<section class="u-section-padding">
 			
 			<div class="container">
 
-				<div class="col col-lg-6">
-					<h2 class="u-text-center">Classes</h2>
-					<p class="burnt-mahogany u-text-center">Whether its your first time or an experienced ceramic artist, Viva Clayworks gives you the classes you need to enjoy the craft of pottery.</p>
-				</div>
+				<h2 class="u-text-center">Classes</h2>
+				<p class="burnt-mahogany u-text-center">Whether its your first time or an experienced ceramic artist, Viva Clayworks gives you the classes you need to enjoy the craft of pottery.</p>
 
 				<div class="row">
 					
@@ -189,9 +188,10 @@
 						
 						<div class="card-wrap">
 
-							<div class="card-img-wrap">
-								<img src="images/6-week-wheel-class.jpg" class="card-img">
-							</div>
+							<a href="classes.html" class="arch-card" style="background-image: url('images/6-week-wheel-class.jpg');">
+								<h4 class="ivory">6 Week Wheel Classes</h4>
+								<img src="images/arrow.svg">
+							</a>
 
 						</div>
 
@@ -202,9 +202,10 @@
 
 						<div class="card-wrap">
 
-							<div class="card-img-wrap">
-								<img src="images/private-group-event.jpg" class="card-img">
-							</div>
+							<a href="classes.html" class="arch-card" style="background-image: url(images/pottery-night-experience.jpg);">
+								<h4 class="ivory">Pottery Night Experience</h4>
+								<img src="images/arrow.svg">
+							</a>
 
 						</div>
 						
@@ -215,9 +216,10 @@
 						
 						<div class="card-wrap">
 
-							<div class="card-img-wrap">
-								<img src="images/pottery-night-experience.jpg" class="card-img">
-							</div>
+							<a href="classes.html" class="arch-card" style="background-image: url(images/private-group-event.jpg);">
+								<h4 class="ivory">Private Group Event</h4>
+								<img src="images/arrow.svg">
+							</a>
 
 						</div>
 
@@ -271,7 +273,8 @@
 
 
 		<!---- VISIT US SECTION ------>
-		<section>
+		<section class="u-section-padding">
+			
 			<div class="container">
 				
 				<div class="row">
@@ -345,57 +348,69 @@
 
 
 		<!-----FOOTER------>
-		<footer class="bg-color-brown">
+		<footer class="u-section-padding bg-color-brown">
 
 			<div class="container">
 
 				<div class="row">
 
-					<div class="col col-lg-5">
+					<div class="footer-top">
 
-						<div class="footer-left"> <!----- FOOTER LEFT STARTS----->
+						<div class="col col-lg-5">
 
-							<a href="index.html"><img src="images/viva_clayworks_logo.svg"></a>
-						
-							<div> <!-----SHORT ABOUT US------>
+							<div class="footer-left"> <!----- FOOTER LEFT STARTS----->
 
-								<p>Handmade ceramic pieces made in our welcoming pottery classes for all skill levels.</p>
-								<img src="images/instagram.svg">
-								<img src="images/facebook.svg">							
-							</div>
-
-						</div> <!----- FOOTER LEFT ENDS------>
-						
-					</div>
-
-					<div class="col col-lg-7">
-						
-						<div class="nav-links">
+								<a href="index.html"><img src="images/viva_clayworks_logo.svg"></a>
 							
-							<div class="item-1"> <!---- ITEM 1 ----->
-								<p> Classes </p>
-								<a href="classes.html">Classes</a>
-								<p>Workshops</p>
-							</div>
+								<div> <!-----SHORT ABOUT US------>
 
-							<div> <!------ ITEM 2 ------>
-								<p>Services</p>
-								<a href="firingservices.html">Firing</a>
-								<p>Volunteer</p>
-							</div>
+									<p>Handmade ceramic pieces made in our welcoming pottery classes for all skill levels.</p>
+									<img src="images/instagram.svg">
+									<img src="images/facebook.svg">							
+								</div>
 
-							<div> <!----- ITEM 3------>
-								<p> Shop </p>
-								<p>Gallery Pieces</p>
-								<p>Tool & Kits</p>
-							</div>
+							</div> <!----- FOOTER LEFT ENDS------>
+							
+						</div>
 
-							<div> <!----- ITEM 4------>
-								<p>About Us</p>
-								<p>Our Story</p>
-								<p>The Team</p>
-								<p>Reviews</p>
-								<p>FAQs</p>
+						<div class="col col-lg-7">
+							
+							<div class="footer-right">
+									
+								<div class="nav-links"> <!---- ITEM 1 ----->
+									<p class="u-text-bold"> Classes </p>
+									<ul>
+										<li><a href="classes.html">Classes</a></li>
+										<li>Workshops</li>
+									</ul>
+								</div>
+
+								<div class="nav-links"> <!------ ITEM 2 ------>
+									<p class="u-text-bold">Services</p>
+									<ul>
+										<li><a href="firingservices.html">Firing</a></li>
+										<li>Volunteer</li>
+									</ul>
+								</div>
+
+								<div class="nav-links"> <!----- ITEM 3------>
+									<p class="u-text-bold"> Shop </p>
+									<ul>
+										<li>Gallery Pieces</li>
+										<li>Tools & Kits</li>
+									</ul>
+								</div>
+
+								<div class="nav-links"> <!----- ITEM 4------>
+									<p class="u-text-bold">About Us</p>
+									<ul>
+										<li>Our Story</li>
+										<li>The Teams</li>
+										<li>Reviews</li>
+										<li>FAQs</li>
+									</ul>
+								</div>
+
 							</div>
 
 						</div>
