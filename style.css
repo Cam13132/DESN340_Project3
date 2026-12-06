@@ -52,7 +52,11 @@
 	border-radius: 20px 20px;
 }
 
-
+.firing-type-wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	gap: 30px;
+}
 
 /* -------GLOBAL STYLES------- */
 
@@ -87,7 +91,7 @@ body {
 }
 
 .u-section-padding {
-	padding: 80px 20px;
+	padding: 60px 20px;
 }
 
 .u-list-none {
@@ -157,7 +161,7 @@ h4 {
 
 p {
 	font-family: "Raleway", sans-serif;
-	color: #FFF3E6;
+	color: #271A17;
 	font-size: 16px;
 	line-height: 25px;
 }
@@ -168,6 +172,10 @@ p {
 
 .u-text-center {
 	text-align: center;
+}
+
+.u-text-left {
+	text-align: left;
 }
 
 .burnt-mahogany {
@@ -181,6 +189,22 @@ p {
 .u-text-bold {
 	font-weight: 600;
 }
+
+.text-margin-bottom {
+	margin-bottom: 0;
+}
+
+.text-margin-top {
+	margin-top: 0;
+}
+.h4-small {
+	font-size: 20px;
+}
+
+.p-small {
+	font-size: 14px;
+}
+
 
 /* ------BUTTON STYLES------*/
 
@@ -212,6 +236,24 @@ p {
 
 .home-hero-img {
 	background-image: url(images/hero-image.jpg);
+	background-size: cover;
+	background-position: center;
+}
+
+.hero-img-1 {
+	background-image: url(images/classes-hero-img.jpg);
+	background-size: cover;
+	background-position: center;
+}
+
+.hero-img-2 {
+	background-image: url(images/contact-hero-img.jpg);
+	background-size: cover;
+	background-position: center;
+}
+
+.hero-img-3 {
+	background-image: url(images/firing-hero-img.jpg);
 	background-size: cover;
 	background-position: center;
 }
@@ -287,7 +329,26 @@ p {
 	width: 100%;
 }
 
+.input-white {
+	border: 1px solid #C5B8B5;
+	background-color: #FFFFFF;
+}
 
+.text-area {
+	height: 8em;
+	width: 100%;
+}
+
+.text-area-wrap {
+	grid-row: 3/span 1;
+	grid-column: 1/span 2;
+}
+
+.contact-card {
+	background-image: url(images/contact-card.svg);
+	background-size: cover;
+	background-position: center;
+}
 
 /*------ FOOTER STYLES------*/
 
