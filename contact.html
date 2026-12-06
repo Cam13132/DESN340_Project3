@@ -72,8 +72,8 @@
 				
 				<div class="row row-align-center">
 
-					<div class="col col-lg-6">
-						<h1 class="text-margin-bottom"> Contact Us </h1>
+					<div class="col col-lg-6 hero-padding">
+						<h1 class="text-margin-bottom text-margin-top "> Contact Us </h1>
 						<p class="ivory">Ready to join our creatively engaged community? Need a bit more information first? Viva Clayworks is looking forward to working with you.</p>
 					</div>
 					
@@ -85,7 +85,7 @@
 
 
 		<!------- MAIN SECTION------>
-		<section>
+		<section class="u-section-padding">
 			
 			<div class="container">
 				
@@ -93,19 +93,40 @@
 					
 					<div class="col col-lg-4">
 						
-						<div>
-							
+						<div class="contact-card">
+							<div class="contact-background"> <!---- Location ----->
+								<img src="images/location.svg">
+								<div>
+									<p>10125 81 Avenue<br>Edmonton, AB T6E 1W9</p>
+								</div>
+							</div>
+
+							<div class="contact-background"> <!---- EMAIL ----->
+								<img src="images/email.svg">
+								<div>
+									<p>info@vivaclayworks.com<br>KJ@VIVACLAYWORKS.COM</p>
+								</div>
+							</div>
+
+							<div class="contact-background contact-padding"> <!-----PHONE NUMBER----->
+								<img src="images/phone.svg">
+								<div>
+									<p>(780) 413-0018</p>
+								</div>
+							</div>
 						</div>
 
-						<div class="u-text-left">
+						<div> <!-----HOURS SECTION ----->
 							<h4> Hours </h4>
-							<p>Monday 11am - 9pm</p>
-							<p>Tuesday 11am - 9pm</p>
-							<p>Wednesday 9am - 9pm</p>
-							<p>Thursday 11am - 9pm</p>
-							<p>Friday 11am - 9pm</p>
-							<p>Saturday 9am - 4pm</p>
-							<p>Sunday 12pm - 3pm</p>
+							<ul class="hours-list">
+								<li><span class="u-text-bold">Monday</span><span>11:00AM - 9:00PM</span></li>
+								<li><span class="u-text-bold">Tuesday</span><span>11:00AM - 9:00PM</span></li>
+								<li><span class="u-text-bold">Wednesday</span><span>9:00AM - 9:00PM</span></li>
+								<li><span class="u-text-bold">Thursday</span><span>11:00AM - 9:00PM</span></li>
+								<li><span class="u-text-bold">Friday</span><span>11:00AM - 9:00PM</span></li>
+								<li><span class="u-text-bold">Saturday</span><span>9:00AM - 4:00PM</span></li>
+								<li><span class="u-text-bold">Sunday</span><span>12:00PM - 3:00PM</span></li>
+							</ul>
 				  			<p class="p-small">*We are closed on all holidays and holiday weekends</p>
 						</div>
 					
@@ -114,11 +135,11 @@
 
 					<div class="col col-lg-7">
 
-						<h3> Have A Question? </h3>
+						<div class="question-form-wrapper"> <!------WRAPPER----->
 
-						<div> <!------WRAPPER----->
+							<h3> Have A Question? </h3>
 
-							<form class="newsletter-form">
+							<form class="question-form">
 
 								<div>
 									<label for="name">First Name</label>
@@ -130,12 +151,12 @@
 									<input type="text" name="last-name" class="input input-white">
 								</div>
 
-								<div>
+								<div class="email-input">
 									<label for="email">Email</label>
 									<input type="text" name="email" class="input input-white">
 								</div>
 
-								<div>
+								<div class="phone-input">
 									<label for="phone">Phone</label>
 									<input type="text" name="phone" class="input input-white">
 								</div>
@@ -145,7 +166,7 @@
 									<textarea id="message" class="input input-white text-area"></textarea>
 								</div>
 
-								<div>
+								<div class="submit-button">
 									<button type="submit" class="button-white button-blue">SUBMIT</button>
 								</div>
 								
@@ -163,6 +184,14 @@
 		</section>
 
 
+		<!-----MAP SECTION------>
+		<section>
+			<div class="container-full">
+				<img src="images/map-2.jpg" style="width:100%">
+			</div>
+		</section>
+
+
 		<!------NEWSLETTER SECTION----->
 		<section class="bg-color-blue">
 			
@@ -171,10 +200,10 @@
 				<div class="row row-justify-center">
 					
 					<div class="col col-lg-10">
-						<h4 class="u-text-center ivory">Sign up for our Newsletter</h4>
+						<h4 class="u-text-center ivory text-margin-bottom h4-big">Sign up for our Newsletter</h4>
 						<p class="u-text-center ivory">Receive notifications for available class openings.</p>
 						
-						<form class="newsletter-form">
+						<form class="newsletter-form newsletter-padding">
 							
 							<div>
 								<label for="name" class="ivory">Full Name </label>

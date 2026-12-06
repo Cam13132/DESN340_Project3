@@ -12,7 +12,9 @@
 }
 
 .card-img-wrap {
+	aspect-ratio: 4/5;
 	width: 100%;
+	height: auto;
 	overflow: hidden;
 	border-radius: 100px 100px 20px 20px;
 }
@@ -92,6 +94,10 @@ body {
 
 .u-section-padding {
 	padding: 60px 20px;
+}
+
+.newsletter-padding {
+	padding: 20px 0px;
 }
 
 .u-list-none {
@@ -174,10 +180,6 @@ p {
 	text-align: center;
 }
 
-.u-text-left {
-	text-align: left;
-}
-
 .burnt-mahogany {
 	color: #271A17;
 }
@@ -199,6 +201,10 @@ p {
 }
 .h4-small {
 	font-size: 20px;
+}
+
+.h4-big {
+	font-size: 35px;
 }
 
 .p-small {
@@ -256,6 +262,10 @@ p {
 	background-image: url(images/firing-hero-img.jpg);
 	background-size: cover;
 	background-position: center;
+}
+
+.hero-padding {
+	padding: 70px 0px;
 }
 
 .hero-section {
@@ -319,6 +329,30 @@ p {
 	align-items: end;
 }
 
+.question-form {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+.question-form-wrapper {
+	margin-left: 90px;
+}
+
+.email-input {
+	grid-column: 1 / span 2;
+}
+
+.phone-input {
+	grid-column: 1 / span 2;
+	grid-row: 3 / auto;
+}
+
+.submit-button {
+	grid-column: 2 / auto;
+	justify-self: end;
+}
+
 .input {
 	border: 1px solid #FFF3E6;
 	background-color: #415E6E;
@@ -335,20 +369,51 @@ p {
 }
 
 .text-area {
-	height: 8em;
+	height: 15em;
 	width: 100%;
 }
 
 .text-area-wrap {
-	grid-row: 3/span 1;
+	grid-row: 4/span 1;
 	grid-column: 1/span 2;
 }
 
 .contact-card {
-	background-image: url(images/contact-card.svg);
-	background-size: cover;
-	background-position: center;
+	display: flex;
+	flex-direction: column;
+	gap: 28px;
+	width: 100%;
+	margin-bottom: 70px;
+	margin-top: 50px;
 }
+
+.contact-background {
+	background-color: #EAE0BD;
+	border-radius: 100px;
+	padding: 0px 32px;
+	display: flex;
+	align-items: center;
+	gap: 32px;
+}
+
+.contact-padding {
+	padding: 12px 32px;
+}
+
+.hours-list {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	max-width: 340px;
+	padding-left: 0;
+}
+
+.hours-list li {
+	display: grid;
+	grid-template-columns: 205px 1fr;
+}
+
 
 /*------ FOOTER STYLES------*/
 
