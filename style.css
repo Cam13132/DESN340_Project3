@@ -274,6 +274,25 @@ p {
 	color: #FFF3E6;
 }
 
+.button-scroll {
+	position: fixed;
+	bottom: 5%;
+	right: 5%;
+	z-index: 10;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.button-hidden {
+	display: none;
+}
+
+.rotated-arrow {
+	transform: rotate(-90deg);
+	width: 30px;
+}
+
 
 
 /* --------HERO STYLES--------*/
@@ -390,7 +409,7 @@ p {
 .img-class-2 {
 	position: absolute;
 	top: 5%;
-	right: -10%;
+	right: -5%;
 }
 
 .img-class-3 {
